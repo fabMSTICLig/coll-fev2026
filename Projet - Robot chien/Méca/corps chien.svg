@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   height="600mm"
+   viewBox="0 0 490 600"
+   width="490mm"
+   version="1.1"
+   id="svg7"
+   sodipodi:docname="chien.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs7">
+    <rect
+       x="537.15076"
+       y="622.49609"
+       width="303.79413"
+       height="190.20206"
+       id="rect1" />
+  </defs>
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.2465865"
+     inkscape:cx="555.58598"
+     inkscape:cy="1557.2629"
+     inkscape:window-width="1472"
+     inkscape:window-height="429"
+     inkscape:window-x="0"
+     inkscape:window-y="30"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg7" />
+  <!--
+ClosedBox - Fully closed box
+
+
+This box is more of a building block than a finished item.
+Use a vector graphics program (like Inkscape) to add holes or adjust the base
+plate.
+
+See BasedBox for variant with a base.
+
+
+Created with Boxes.py (https://boxes.hackerspace-bamberg.de/)
+Creation date: 2026-02-03 08:52:33
+Command line (remove spaces between dashes): boxes ClosedBox - -h=200.0 - -thickness=5.0 - -burn=0 - -spacing=0.5
+Url: https://boxes.hackerspace-bamberg.de/ClosedBox?FingerJoint_style=rectangular&FingerJoint_surroundingspaces=2.0&FingerJoint_bottom_lip=0.0&FingerJoint_edge_width=1.0&FingerJoint_extra_length=0.0&FingerJoint_finger=2.0&FingerJoint_play=0.0&FingerJoint_space=2.0&FingerJoint_width=1.0&x=100.0&y=100.0&h=200.0&outside=0&outside=1&thickness=5.0&burn=0&format=svg&labels=0&labels=1&reference=100.0&tabs=0.0&qr_code=0&inner_corners=loop&spacing=0.5&debug=0&language=fr&render=2
+Url short: https://boxes.hackerspace-bamberg.de/ClosedBox?h=200.0&thickness=5.0&burn=0&spacing=0.5
+SettingsUrl: https://boxes.hackerspace-bamberg.de/ClosedBox?FingerJoint_style=rectangular&FingerJoint_surroundingspaces=2.0&FingerJoint_bottom_lip=0.0&FingerJoint_edge_width=1.0&FingerJoint_extra_length=0.0&FingerJoint_finger=2.0&FingerJoint_play=0.0&FingerJoint_space=2.0&FingerJoint_width=1.0&x=100.0&y=100.0&h=200.0&outside=0&outside=1&thickness=5.0&burn=0&format=svg&labels=0&labels=1&reference=100.0&tabs=0.0&qr_code=0&inner_corners=loop&spacing=0.5&debug=0&language=fr&render=2
+SettingsUrl short: https://boxes.hackerspace-bamberg.de/ClosedBox?h=200.0&thickness=5.0&burn=0&spacing=0.5
+-->
+  <title
+     id="title1">ClosedBox</title>
+  <metadata
+     id="metadata1">
+    <rdf:RDF>
+      <cc:Work>
+        <dc:title>ClosedBox</dc:title>
+        <dc:date>2026-02-03 08:52:33</dc:date>
+        <dc:source>https://boxes.hackerspace-bamberg.de/ClosedBox?FingerJoint_style=rectangular&amp;FingerJoint_surroundingspaces=2.0&amp;FingerJoint_bottom_lip=0.0&amp;FingerJoint_edge_width=1.0&amp;FingerJoint_extra_length=0.0&amp;FingerJoint_finger=2.0&amp;FingerJoint_play=0.0&amp;FingerJoint_space=2.0&amp;FingerJoint_width=1.0&amp;x=100.0&amp;y=100.0&amp;h=200.0&amp;outside=0&amp;outside=1&amp;thickness=5.0&amp;burn=0&amp;format=svg&amp;labels=0&amp;labels=1&amp;reference=100.0&amp;tabs=0.0&amp;qr_code=0&amp;inner_corners=loop&amp;spacing=0.5&amp;debug=0&amp;language=fr&amp;render=2</dc:source>
+        <dc:source>https://boxes.hackerspace-bamberg.de/ClosedBox?h=200.0&amp;thickness=5.0&amp;burn=0&amp;spacing=0.5</dc:source>
+        <dc:description>Fully closed box
+
+This box is more of a building block than a finished item.
+Use a vector graphics program (like Inkscape) to add holes or adjust the base
+plate.
+
+See BasedBox for variant with a base.
+
+Created with Boxes.py (https://boxes.hackerspace-bamberg.de/)
+Command line: boxes ClosedBox --FingerJoint_style=rectangular --FingerJoint_surroundingspaces=2.0 --FingerJoint_bottom_lip=0.0 --FingerJoint_edge_width=1.0 --FingerJoint_extra_length=0.0 --FingerJoint_finger=2.0 --FingerJoint_play=0.0 --FingerJoint_space=2.0 --FingerJoint_width=1.0 --x=100.0 --y=100.0 --h=200.0 --outside=0 --outside=1 --thickness=5.0 --burn=0 --format=svg --labels=0 --labels=1 --reference=100.0 --tabs=0.0 --qr_code=0 --inner_corners=loop --spacing=0.5 --debug=0
+Command line short: boxes ClosedBox --h=200.0 --thickness=5.0 --burn=0 --spacing=0.5
+Url: https://boxes.hackerspace-bamberg.de/ClosedBox?FingerJoint_style=rectangular&amp;FingerJoint_surroundingspaces=2.0&amp;FingerJoint_bottom_lip=0.0&amp;FingerJoint_edge_width=1.0&amp;FingerJoint_extra_length=0.0&amp;FingerJoint_finger=2.0&amp;FingerJoint_play=0.0&amp;FingerJoint_space=2.0&amp;FingerJoint_width=1.0&amp;x=100.0&amp;y=100.0&amp;h=200.0&amp;outside=0&amp;outside=1&amp;thickness=5.0&amp;burn=0&amp;format=svg&amp;labels=0&amp;labels=1&amp;reference=100.0&amp;tabs=0.0&amp;qr_code=0&amp;inner_corners=loop&amp;spacing=0.5&amp;debug=0&amp;language=fr&amp;render=2
+Url short: https://boxes.hackerspace-bamberg.de/ClosedBox?h=200.0&amp;thickness=5.0&amp;burn=0&amp;spacing=0.5
+SettingsUrl: https://boxes.hackerspace-bamberg.de/ClosedBox?FingerJoint_style=rectangular&amp;FingerJoint_surroundingspaces=2.0&amp;FingerJoint_bottom_lip=0.0&amp;FingerJoint_edge_width=1.0&amp;FingerJoint_extra_length=0.0&amp;FingerJoint_finger=2.0&amp;FingerJoint_play=0.0&amp;FingerJoint_space=2.0&amp;FingerJoint_width=1.0&amp;x=100.0&amp;y=100.0&amp;h=200.0&amp;outside=0&amp;outside=1&amp;thickness=5.0&amp;burn=0&amp;format=svg&amp;labels=0&amp;labels=1&amp;reference=100.0&amp;tabs=0.0&amp;qr_code=0&amp;inner_corners=loop&amp;spacing=0.5&amp;debug=0&amp;language=fr&amp;render=2
+SettingsUrl short: https://boxes.hackerspace-bamberg.de/ClosedBox?h=200.0&amp;thickness=5.0&amp;burn=0&amp;spacing=0.5
+</dc:description>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <path
+     d="m 15,515 h 10 v -5 h 10 v 5 h 10 v -5 h 10 v 5 h 10 v -5 h 10 v 5 h 10 v -5 h 10 v 5 h 10 5 v -5 -10 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -10 -5 h -5 -10 v 5 H 85 v -5 H 75 v 5 H 65 v -5 H 55 v 5 H 45 v -5 H 35 v 5 H 25 v -5 H 15 10 v 5 10 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 10 5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path2"
+     style="fill:none;fill-opacity:0.366667;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     d="m 117.5,515 h 10 v -5 h 10 v 5 h 10 v -5 h 10 v 5 h 10 v -5 h 10 v 5 h 10 v -5 h 10 v 5 h 10 v -5 -10 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -10 -5 h -10 v 5 h -10 v -5 h -10 v 5 h -10 v -5 h -10 v 5 h -10 v -5 h -10 v 5 h -10 v -5 h -10 v 5 10 h -5 v 10 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 10 h 5 v 10 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path3"
+     style="fill:none;fill-opacity:0.366667;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     id="path4"
+     style="fill:none;fill-opacity:0.366667;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+     d="M 117.4998 112.50011 L 117.4998 117.4998 L 117.4998 127.50023 L 112.50011 127.50023 L 112.50011 137.50013 L 117.4998 137.50013 L 117.4998 147.50004 L 112.50011 147.50004 L 112.50011 157.49995 L 117.4998 157.49995 L 117.4998 167.49985 L 112.50011 167.49985 L 112.50011 177.49976 L 117.4998 177.49976 L 117.4998 187.50018 L 112.50011 187.50018 L 112.50011 197.50009 L 117.4998 197.50009 L 117.4998 207.5 L 112.50011 207.5 L 112.50011 217.4999 L 117.4998 217.4999 L 117.4998 227.49981 L 112.50011 227.49981 L 112.50011 237.50023 L 117.4998 237.50023 L 117.4998 247.50014 L 112.50011 247.50014 L 112.50011 257.50004 L 117.4998 257.50004 L 117.4998 267.49995 L 112.50011 267.49995 L 112.50011 277.49986 L 117.4998 277.49986 L 117.4998 287.49976 L 112.50011 287.49976 L 112.50011 297.50019 L 117.4998 297.50019 L 117.4998 307.50009 L 117.4998 312.49979 L 127.50023 312.49979 L 127.50023 307.50009 L 137.50013 307.50009 L 137.50013 312.49979 L 147.50004 312.49979 L 147.50004 307.50009 L 157.49995 307.50009 L 157.49995 312.49979 L 167.49985 312.49979 L 167.49985 307.50009 L 177.49976 307.50009 L 177.49976 312.49979 L 187.50018 312.49979 L 187.50018 307.50009 L 197.50009 307.50009 L 197.50009 312.49979 L 207.5 312.49979 L 207.5 307.50009 L 207.5 297.50019 L 212.50021 297.50019 L 212.50021 287.49976 L 207.5 287.49976 L 207.5 277.49986 L 212.50021 277.49986 L 212.50021 267.49995 L 207.5 267.49995 L 207.5 257.50004 L 212.50021 257.50004 L 212.50021 247.50014 L 207.5 247.50014 L 207.5 237.50023 L 212.50021 237.50023 L 212.50021 227.49981 L 207.5 227.49981 L 207.5 217.4999 L 212.50021 217.4999 L 212.50021 207.5 L 207.5 207.5 L 207.5 197.50009 L 212.50021 197.50009 L 212.50021 187.50018 L 207.5 187.50018 L 207.5 177.49976 L 212.50021 177.49976 L 212.50021 167.49985 L 207.5 167.49985 L 207.5 157.49995 L 212.50021 157.49995 L 212.50021 147.50004 L 207.5 147.50004 L 207.5 137.50013 L 212.50021 137.50013 L 212.50021 127.50023 L 207.5 127.50023 L 207.5 117.4998 L 207.5 112.50011 L 197.50009 112.50011 L 197.50009 117.4998 L 187.50018 117.4998 L 187.50018 112.50011 L 177.49976 112.50011 L 177.49976 117.4998 L 167.49985 117.4998 L 167.49985 112.50011 L 157.49995 112.50011 L 157.49995 117.4998 L 147.50004 117.4998 L 147.50004 112.50011 L 137.50013 112.50011 L 137.50013 117.4998 L 127.50023 117.4998 L 127.50023 112.50011 L 117.4998 112.50011 z " />
+  <path
+     id="path5"
+     style="fill:none;fill-opacity:0.366667;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+     d="m 9.9999064,112.50011 v 4.99969 10.00043 h 5.0002116 v 9.9999 H 9.9999064 v 9.99991 h 5.0002116 v 9.99991 H 9.9999064 v 9.9999 h 5.0002116 v 9.99991 H 9.9999064 v 10.00042 h 5.0002116 v 9.99991 H 9.9999064 V 207.5 h 5.0002116 v 9.9999 H 9.9999064 v 9.99991 h 5.0002116 v 10.00042 H 9.9999064 v 9.99991 h 5.0002116 v 9.9999 H 9.9999064 v 9.99991 h 5.0002116 v 9.99991 H 9.9999064 v 9.9999 h 5.0002116 v 10.00043 H 9.9999064 v 9.9999 4.9997 h 5.0002116 9.999906 v -4.9997 h 9.999907 v 4.9997 h 9.999906 v -4.9997 h 9.999907 v 4.9997 h 10.000423 v -4.9997 h 9.999906 v 4.9997 h 9.999907 v -4.9997 h 9.999906 v 4.9997 H 104.99979 110 v -4.9997 -9.9999 h -5.00021 V 287.49976 H 110 v -9.9999 h -5.00021 v -9.99991 H 110 v -9.99991 h -5.00021 v -9.9999 H 110 v -9.99991 h -5.00021 V 227.49981 H 110 v -9.99991 h -5.00021 V 207.5 H 110 v -9.99991 h -5.00021 v -9.99991 H 110 v -10.00042 h -5.00021 v -9.99991 H 110 v -9.9999 h -5.00021 v -9.99991 H 110 v -9.99991 h -5.00021 v -9.9999 H 110 v -10.00043 -4.99969 h -5.00021 -9.999904 v 4.99969 H 84.99998 v -4.99969 h -9.999907 v 4.99969 h -9.999906 v -4.99969 H 54.999744 v 4.99969 h -9.999907 v -4.99969 h -9.999906 v 4.99969 h -9.999907 v -4.99969 h -9.999906 z m 14.0001786,17.49971 h 9.999907 v 10.00042 h -9.999907 z m 61.793645,0 h 9.999906 v 10.00042 H 85.79373 Z" />
+  <path
+     id="path6"
+     style="fill:none;fill-opacity:0.366667;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+     d="m 25.000024,9.9999064 v 5.0002116 h -9.999906 v 9.999906 H 9.9999064 v 9.999907 h 5.0002116 v 9.999906 H 9.9999064 v 9.999907 H 15.000118 V 65.000167 H 9.9999064 v 9.999906 H 15.000118 V 84.99998 H 9.9999064 v 9.999906 h 5.0002116 v 9.999904 h 9.999906 V 110 h 9.999907 v -5.00021 h 9.999906 V 110 h 9.999907 v -5.00021 H 65.000167 V 110 h 9.999906 v -5.00021 H 84.99998 V 110 h 9.999906 v -5.00021 h 9.999904 V 94.999886 H 110 V 84.99998 h -5.00021 V 75.000073 H 110 v -9.999906 h -5.00021 V 54.999744 H 110 v -9.999907 h -5.00021 V 34.999931 H 110 v -9.999907 h -5.00021 V 15.000118 H 94.999886 V 9.9999064 H 84.99998 V 15.000118 H 75.000073 V 9.9999064 H 65.000167 V 15.000118 H 54.999744 V 9.9999064 H 44.999837 V 15.000118 H 34.999931 V 9.9999064 Z M 41.177848,21.277254 H 78.177657 V 51.27749 H 41.177848 Z" />
+  <path
+     id="path7"
+     style="fill:none;fill-opacity:0.366667;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+     d="M 127.50023,9.9999064 V 15.000118 H 117.4998 v 9.999906 h -4.99969 v 9.999907 h 4.99969 v 9.999906 h -4.99969 v 9.999907 h 4.99969 v 10.000423 h -4.99969 v 9.999906 h 4.99969 v 9.999907 h -4.99969 v 9.999906 h 4.99969 v 9.999904 h 10.00043 V 110 h 9.9999 v -5.00021 h 9.99991 V 110 h 9.99991 v -5.00021 h 9.9999 V 110 h 9.99991 v -5.00021 h 10.00042 V 110 h 9.99991 v -5.00021 H 207.5 v -9.999904 h 5.00021 V 84.99998 H 207.5 v -9.999907 h 5.00021 V 65.000167 H 207.5 V 54.999744 h 5.00021 V 44.999837 H 207.5 v -9.999906 h 5.00021 V 25.000024 H 207.5 v -9.999906 h -9.99991 V 9.9999064 h -9.99991 V 15.000118 H 177.49976 V 9.9999064 h -9.99991 v 5.0002116 h -9.9999 V 9.9999064 h -9.99991 v 5.0002116 h -9.99991 V 9.9999064 Z m 25.99789,14.8781616 h 18.00407 v 10.47533 h -18.00407 z" />
+  <path
+     d="m 216.99896,13.522355 v 10 h 5 v 10 h -5 v 9.999999 5 h 5 5 v -5 h 10 v 5 h 5 5 v -5 -9.999999 h -5 v -10 h 5 v -10 -5 h -5 -5 v 5 h -10 v -5 h -5 -5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path2-9"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     d="m 216.99896,56.022354 v 15 h 5 v 10 h -5 v 10 h 5 v 9.999996 h -5 v 10 h 5 v 10 h -5 v 15 h 5 5 v 5 h 10 v -5 h 5 5 v -15 h -5 v -10 h 5 v -10 h -5 v -9.999996 h 5 v -10 h -5 v -10 h 5 v -15 h -5 -5 v -5 h -10 v 5 h -5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path3-0"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     d="m 249.49896,56.022354 v 15 h 5 v 10 h -5 v 10 h 5 v 9.999996 h -5 v 10 h 5 v 10 h -5 v 15 h 5 5 v 5 h 10 v -5 h 5 5 v -15 h -5 v -10 h 5 v -10 h -5 v -9.999996 h 5 v -10 h -5 v -10 h 5 v -15 h -5 -5 v -5 h -10 v 5 h -5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path4-7"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     d="m 249.49896,13.522355 v 10 h 5 v 10 h -5 v 9.999999 5 h 5 5 v -5 h 10 v 5 h 5 5 v -5 -9.999999 h -5 v -10 h 5 v -10 -5 h -5 -5 v 5 h -10 v -5 h -5 -5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path5-1"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     id="path6-2"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+     d="m 371.99916,23.522275 h -5.00022 v -9.9999 h -15.00011 v -5.00022 h -9.99991 v 5.00022 h -9.99991 v -5.00022 h -9.99991 v 5.00022 h -9.9999 v -5.00022 h -10.00043 v 5.00022 h -14.9996 v 9.9999 h -5.00021 v 9.99991 h 5.00021 v 10.000419 h 14.9996 v 4.9997 h 10.00043 v -4.9997 h 9.9999 v 4.9997 h 9.99991 v -4.9997 h 9.99991 v 4.9997 h 9.99991 v -4.9997 h 15.00011 V 33.522185 h 5.00022 z m -50.00006,0 V 35.522574 H 297.99902 V 23.522275 Z" />
+  <path
+     d="m 286.99896,56.022354 v 10 h -5 v 10 h 5 v 10 h 15 v 5 h 10 v -5 h 10 v 5 h 10 v -5 h 10 v 5 h 10 v -5 h 15 v -10 h 5 v -10 h -5 v -10 h -15 v -5 h -10 v 5 h -10 v -5 h -10 v 5 h -10 v -5 h -10 v 5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path7-1"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <rect
+     style="fill:none;fill-opacity:0.375;stroke:#ff0000;stroke-width:0.2;stroke-dasharray:none;stroke-opacity:1"
+     id="rect7"
+     width="10"
+     height="10"
+     x="23.522362"
+     y="-269.49896"
+     transform="rotate(90)" />
+  <rect
+     style="fill:none;fill-opacity:0.375;stroke:#ff0000;stroke-width:0.2;stroke-dasharray:none;stroke-opacity:1"
+     id="rect7-4"
+     width="10"
+     height="10"
+     x="23.522362"
+     y="-236.99896"
+     transform="rotate(90)" />
+  <rect
+     style="fill:none;fill-opacity:0.375;stroke:#ff0000;stroke-width:0.2;stroke-dasharray:none;stroke-opacity:1"
+     id="rect8-1"
+     width="12"
+     height="24"
+     x="66.022362"
+     y="-321.99896"
+     transform="rotate(90)" />
+  <path
+     id="path2-9-6"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+     d="m 406.01855,135.95431 h 5.00021 4.9997 v -5.00021 h 10.00042 v 5.00021 h 4.99969 5.00022 v -5.00021 -9.99991 h -5.00022 v -9.99991 h 5.00022 v -10.00042 -4.999694 h -5.00022 -4.99969 v 4.999694 h -10.00042 v -4.999694 h -4.9997 -5.00021 v 4.999694 10.00042 h 5.00021 v 9.99991 h -5.00021 v 9.99991 z m 9.99991,-15.00167 v -9.99991 h 10.00042 v 9.99991 z" />
+  <path
+     d="m 436.01866,88.454086 v -15 h -5.00003 v -10 h 5.00003 V 53.454082 h -5.00003 V 43.454081 h 5.00003 v -10 h -5.00003 v -9.999999 h 5.00003 v -15 h -5.00003 -5 v -5 h -10 v 5 h -5 -5 v 15 h 5 v 9.999999 h -5 v 10 h 5 v 10.000001 h -5 v 10.000004 h 5 v 10 h -5 v 15 h 5 5 v 5 h 10 v -5 h 5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path3-0-2"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     d="m 403.51863,88.454086 v -15 h -5 v -10 h 5 V 53.454082 h -5 V 43.454081 h 5 v -10 h -5 v -9.999999 h 5 v -15 h -5 -5 v -5 h -10 v 5 h -5 -5 v 15 h 5 v 9.999999 h -5 v 10 h 5 v 10.000001 h -5 v 10.000004 h 5 v 10 h -5 v 15 h 5 5 v 5 h 10 v -5 h 5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path4-7-4"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     id="path5-1-7"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+     d="m 373.51873,135.95431 h 4.99969 5.00021 v -5.00021 h 9.99991 v 5.00021 h 5.00021 4.99969 v -5.00021 -9.99991 h -4.99969 v -9.99991 h 4.99969 v -10.00042 -4.999694 h -4.99969 -5.00021 v 4.999694 h -9.99991 v -4.999694 h -5.00021 -4.99969 v 4.999694 10.00042 h 4.99969 v 9.99991 h -4.99969 v 9.99991 z m 9.9999,-15.00167 v -9.99991 h 9.99991 v 9.99991 z" />
+  <path
+     id="path6-2-6"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+     d="m 314.09299,135.88582 v 5.00021 h -14.9996 v 9.9999 h -5.00021 v 9.99991 h 5.00021 v 9.99991 h 14.9996 v 5.00021 h 9.99991 v -5.00021 h 10.00042 v 5.00021 h 9.99991 v -5.00021 h 9.9999 v 5.00021 h 9.99991 v -5.00021 h 15.00012 v -9.99991 h 5.00021 v -9.99991 h -5.00021 v -9.9999 h -15.00012 v -5.00021 h -9.99991 v 5.00021 h -9.9999 v -5.00021 h -9.99991 v 5.00021 H 324.0929 v -5.00021 z m 30.00024,12.99869 h 24.00008 v 11.99978 h -24.00008 z" />
+  <path
+     d="m 367.9827,128.45409 v -10 h 5 v -10 h -5 V 98.454085 h -15.00001 v -4.999999 h -10 v 5 h -10 v -5 h -9.99999 v 5 h -10 v -5 h -10 v 5 h -15 v 10.000004 h -5 v 10 h 5 v 10 h 15 v 5 h 10 v -5 h 10 v 5 h 9.99999 v -5 h 10 v 5 h 10 v -5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path7-1-7"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <rect
+     style="fill:none;fill-opacity:0.375;stroke:#ff0000;stroke-width:0.2;stroke-dasharray:none;stroke-opacity:1"
+     id="rect8-1-8"
+     width="12"
+     height="24"
+     x="-118.45255"
+     y="332.98267"
+     transform="rotate(-90)" />
+  <path
+     d="m 362.50032,213.31769 v -10 h -5 v -10 h 5 v -10 -5 h -5 -5 v 5 h -10 v -5 h -5 -5 v 5 10 h 5 v 10 h -5 v 10 5 h 5 5 v -5 h 10 v 5 h 5 5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path2-9-2"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     d="m 220.00032,428.32163 v 15 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 15 h 5 5 v 5 h 10 v -5 h 5 5 v -15 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -15 h -5 -5 v -5 h -10 v 5 h -5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path3-0-5"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     d="m 397.50032,147.63618 v 15 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 15 h 5 5 v 5 h 10 v -5 h 5 5 v -15 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -15 h -5 -5 v -5 h -10 v 5 h -5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path4-7-6"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     d="m 330.00032,213.31769 v -10 h -5 v -10 h 5 v -10 -5 h -5 -5 v 5 h -10 v -5 h -5 -5 v 5 10 h 5 v 10 h -5 v 10 5 h 5 5 v -5 h 10 v 5 h 5 5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path5-1-5"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     d="m 220.00032,418.32163 h 10 v 5 h 10 v -5 h 10 v -15 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -15 h -10 v -5 h -10 v 5 h -10 v 15 h -5 v 10 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 10 h 5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path6-2-3"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     d="m 448.62106,88.454086 h 10 v 5 h 10 v -5 h 10 v -15 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -15 h -10 v -5 h -10 v 5 h -10 v 15 h -5 v 10 h 5 v 10 h -5 v 10 h 5 v 10 h -5 v 10 h 5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path7-1-1"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     d="m 220.00032,297.63617 h 10 v -5 h 10 v 5 h 10 5 v -5 -5 h -5 v -10 h 5 v -5 -5 h -5 -10 v 5 h -10 v -5 h -10 -5 v 5 5 h 5 v 10 h -5 v 5 5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path2-9-8"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     d="m 262.50032,297.63617 h 15 v -5 h 10 v 5 h 10 v -5 h 10 v 5 h 10 v -5 h 10 v 5 h 15 v -5 -5 h 5 v -10 h -5 v -5 -5 h -15 v 5 h -10 v -5 h -10 v 5 h -10 v -5 h -10 v 5 h -10 v -5 h -15 v 5 5 h -5 v 10 h 5 v 5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path3-0-4"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     d="m 262.50032,265.13617 h 15 v -5 h 10 v 5 h 10 v -5 h 10 v 5 h 10 v -5 h 10 v 5 h 15 v -5 -5 h 5 v -10 h -5 v -5 -5 h -15 v 5 h -10 v -5 h -10 v 5 h -10 v -5 h -10 v 5 h -10 v -5 h -15 v 5 5 h -5 v 10 h 5 v 5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path4-7-7"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     d="m 220.00032,265.13617 h 10 v -5 h 10 v 5 h 10 5 v -5 -5 h -5 v -10 h 5 v -5 -5 h -5 -10 v 5 h -10 v -5 h -10 -5 v 5 5 h 5 v 10 h -5 v 5 5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path5-1-4"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     d="m 220.00032,227.63617 h 10 v 5 h 10 v -5 h 10 v -15 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -9.99999 h 5 v -10 h -5 v -15 h -10 v -5 h -10 v 5 h -10 v 15 h -5 v 10 h 5 v 9.99999 h -5 v 10 h 5 v 10 h -5 v 10 h 5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path6-2-5"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     d="m 262.50032,227.63617 h 10 v 5 h 10 v -5 h 10 v -15 h 5 v -10 h -5 v -10 h 5 v -10 h -5 v -9.99999 h 5 v -10 h -5 v -15 h -10 v -5 h -10 v 5 h -10 v 15 h -5 v 10 h 5 v 9.99999 h -5 v 10 h 5 v 10 h -5 v 10 h 5 z"
+     stroke="#000000"
+     stroke-width="0.05"
+     id="path7-1-6"
+     style="fill:none;stroke:#ff0000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     id="path4-6"
+     style="fill:none;fill-opacity:0.375;stroke:#ff0000;stroke-width:0.2;stroke-dasharray:none;stroke-opacity:1"
+     d="m 327.50032,297.63617 a 40,40 0 0 0 -40.00015,40.00015 40,40 0 0 0 40.00015,39.99962 40,40 0 0 0 40.00014,-39.99962 40,40 0 0 0 -40.00014,-40.00015 z m 0,36.99981 a 3,3 0 0 1 3.00033,3.00034 3,3 0 0 1 -3.00033,2.99981 3,3 0 0 1 -2.99982,-2.99981 3,3 0 0 1 2.99982,-3.00034 z" />
+  <path
+     id="path4-7-1"
+     style="fill:none;fill-opacity:0.375;stroke:#ff0000;stroke-width:0.2;stroke-dasharray:none;stroke-opacity:1"
+     d="m 392.24696,235.13617 a 40,40 0 0 0 -40.00014,40.00014 40,40 0 0 0 40.00014,39.99962 40,40 0 0 0 39.99962,-39.99962 40,40 0 0 0 -39.99962,-40.00014 z m 0,36.99981 a 3,3 0 0 1 2.99982,3.00033 3,3 0 0 1 -2.99982,2.99982 3,3 0 0 1 -3.00033,-2.99982 3,3 0 0 1 3.00033,-3.00033 z" />
+  <path
+     id="rect1-8"
+     style="fill:none;fill-opacity:0.375;stroke:#ff0000;stroke-width:0.2;stroke-dasharray:none;stroke-opacity:1"
+     d="m 209.13582,313.42487 c -0.0225,4.36542 2.95583,9.03286 10.86497,14.21154 h 49.99953 V 315.1364 h 20.00033 v -5.00022 h -20.00033 v -12.50001 h -49.99953 c -5.84682,5.06207 -10.83608,10.17603 -10.86497,15.7887 z" />
+  <g
+     id="g2"
+     transform="translate(-3.0003455)">
+    <path
+       style="font-weight:bold;font-size:32px;-inkscape-font-specification:sans-serif;white-space:pre;stroke-width:0.2"
+       d="m 79.108922,347.43956 q 0.686263,0 1.269175,0.20258 0.578776,0.20257 0.99632,0.60358 0.417547,0.40101 0.649057,1.00045 0.227375,0.59945 0.227375,1.38493 0,0.73174 -0.219107,1.32705 -0.219109,0.59531 -0.636653,1.02113 -0.401011,0.40927 -0.992188,0.63252 -0.595312,0.22324 -1.298112,0.22324 -0.388607,0 -0.698666,-0.0455 -0.314193,-0.0413 -0.578776,-0.11162 -0.276985,-0.0785 -0.500227,-0.17776 -0.227378,-0.0951 -0.396875,-0.17777 v -1.49242 h 0.181901 q 0.115755,0.0992 0.293521,0.23565 0.173633,0.13642 0.396875,0.26872 0.227377,0.13229 0.491961,0.22324 0.264583,0.091 0.566372,0.091 0.334865,0 0.636654,-0.10749 0.301791,-0.10335 0.558107,-0.34726 0.243911,-0.23565 0.396875,-0.62426 0.148828,-0.3886 0.148828,-0.94257 0,-0.57878 -0.161232,-0.96739 -0.165365,-0.3886 -0.413412,-0.61185 -0.252179,-0.22737 -0.562239,-0.32659 -0.310057,-0.0951 -0.611849,-0.0951 -0.289388,0 -0.570508,0.0868 -0.285252,0.0868 -0.525031,0.23565 -0.202573,0.11989 -0.376206,0.25631 -0.173633,0.13643 -0.285252,0.23565 h -0.165365 v -1.47175 q 0.23151,-0.10335 0.442349,-0.1943 0.210841,-0.091 0.442352,-0.1571 0.301789,-0.0868 0.566372,-0.13229 0.264583,-0.0455 0.727604,-0.0455 z m -4.750096,0.11989 h 1.488281 v 6.43268 h -1.488281 z m -5.97793,2.04639 h 3.406511 q -0.03307,-0.5457 -0.413412,-0.83509 -0.384474,-0.28939 -1.128615,-0.28939 -0.471289,0 -0.913637,0.1695 -0.442352,0.1695 -0.698667,0.3638 h -0.165365 v -1.19476 q 0.504362,-0.20257 0.950847,-0.29352 0.446484,-0.091 0.988054,-0.091 1.397331,0 2.141472,0.62838 0.74414,0.62839 0.74414,1.79008 0,1.14928 -0.702799,1.81901 -0.706935,0.67386 -1.934766,0.67386 -1.132747,0 -1.703255,-0.57464 -0.570508,-0.57051 -0.570508,-1.64538 z m 1.480013,0.8723 q 0.01241,0.46715 0.231511,0.7028 0.219106,0.23564 0.682127,0.23564 0.429948,0 0.706935,-0.22324 0.276984,-0.22324 0.310057,-0.7152 z m -0.599448,4.01009 v -0.0827 l 1.455209,-1.54203 h 1.016992 l -1.021125,1.62471 z m -6.469888,-3.63802 v -3.29076 h 1.49655 v 2.31924 q 0,0.339 0.01654,0.57464 0.01654,0.23978 0.09095,0.38861 0.07441,0.14883 0.227375,0.21497 0.148828,0.0703 0.421679,0.0703 0.21911,0 0.425816,-0.0909 0.206705,-0.0868 0.37207,-0.18603 v -3.29076 h 1.488281 v 4.64261 H 65.84255 v -0.51263 q -0.384474,0.30179 -0.735873,0.47129 -0.351401,0.1695 -0.777213,0.1695 -0.458888,0 -0.810287,-0.2067 -0.351401,-0.20258 -0.549838,-0.59945 -0.446484,0.3762 -0.868164,0.59118 -0.42168,0.21497 -0.826823,0.21497 -0.752409,0 -1.141016,-0.45062 -0.392739,-0.45062 -0.392739,-1.29811 v -3.02204 h 1.496549 v 2.31924 q 0,0.34313 0.01654,0.57878 0.01241,0.23564 0.08681,0.38447 0.07028,0.14883 0.223242,0.21497 0.152964,0.0703 0.429948,0.0703 0.186036,0 0.363802,-0.0661 0.177768,-0.062 0.434083,-0.21084 z m -8.9917,-1.24437 h 3.40651 q -0.03307,-0.5457 -0.413411,-0.83509 -0.384472,-0.28939 -1.128612,-0.28939 -0.471289,0 -0.913641,0.1695 -0.442349,0.1695 -0.698664,0.3638 h -0.165364 v -1.19476 q 0.504362,-0.20257 0.950846,-0.29352 0.446484,-0.091 0.988052,-0.091 1.397331,0 2.141471,0.62838 0.744141,0.62839 0.744141,1.79008 0,1.14928 -0.7028,1.81901 -0.706932,0.67386 -1.934765,0.67386 -1.132748,0 -1.703255,-0.57464 -0.570508,-0.57051 -0.570508,-1.64538 z m 1.480013,0.8723 q 0.01241,0.46715 0.23151,0.7028 0.21911,0.23564 0.682131,0.23564 0.429947,0 0.706932,-0.22324 0.276987,-0.22324 0.31006,-0.7152 z m -7.193359,-2.91869 h 1.496549 v 2.30271 q 0,0.28112 0.02894,0.5581 0.02894,0.28112 0.09922,0.41341 0.08268,0.15296 0.243911,0.22324 0.157097,0.0703 0.442352,0.0703 0.20257,0 0.413411,-0.0661 0.206706,-0.0662 0.450618,-0.21084 v -3.29076 h 1.488281 v 4.64261 h -1.488281 v -0.51263 q -0.396875,0.31006 -0.760678,0.47543 -0.367934,0.16536 -0.814419,0.16536 -0.752409,0 -1.174088,-0.43822 -0.425815,-0.43821 -0.425815,-1.31051 z m -4.336685,0.0413 q 0.239778,-0.062 0.508495,-0.0951 0.268718,-0.0372 0.657325,-0.0372 0.868164,0 1.293977,0.3514 0.421679,0.3514 0.421679,1.20303 v 2.17041 h 0.611849 v 1.00872 h -0.611849 v 1.32705 h -1.488281 v -1.32705 h -1.393195 v -1.00872 h 1.393195 v -1.64538 q 0,-0.24391 -0.0041,-0.42581 -0.0041,-0.1819 -0.06615,-0.3266 -0.05788,-0.14469 -0.202573,-0.23151 -0.148828,-0.0827 -0.429948,-0.0827 -0.115755,0 -0.301789,0.0496 -0.190169,0.0496 -0.264583,0.0909 H 43.74987 Z"
+       id="text1"
+       aria-label="Clément" />
+    <rect
+       style="fill:none;stroke:#ff0000;stroke-width:1.155"
+       id="rect2"
+       width="6.0001502"
+       height="8.0000296"
+       x="60"
+       y="422.55826" />
+  </g>
+</svg>

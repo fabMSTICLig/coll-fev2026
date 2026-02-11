@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   height="209.30mm"
+   viewBox="0.0 0.0 144.90 209.30"
+   width="144.90mm"
+   version="1.1"
+   id="svg7"
+   sodipodi:docname="frosch PIEDS.svg"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs7" />
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.13285262"
+     inkscape:cx="-843.03946"
+     inkscape:cy="587.11677"
+     inkscape:window-width="1278"
+     inkscape:window-height="1360"
+     inkscape:window-x="-7"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg7" />
+  <!--
+ClosedBox - Fully closed box
+
+
+This box is more of a building block than a finished item.
+Use a vector graphics program (like Inkscape) to add holes or adjust the base
+plate.
+
+See BasedBox for variant with a base.
+
+
+Created with Boxes.py (https://boxes.hackerspace-bamberg.de/)
+Creation date: 2026-02-03 10:20:22
+Command line (remove spaces between dashes): boxes ClosedBox - -x=61 - -y=57 - -h=57 - -thickness=5.0 - -spacing=0.5
+Url: https://boxes.hackerspace-bamberg.de/ClosedBox?FingerJoint_style=rectangular&FingerJoint_surroundingspaces=2.0&FingerJoint_bottom_lip=0.0&FingerJoint_edge_width=1.0&FingerJoint_extra_length=0.0&FingerJoint_finger=2.0&FingerJoint_play=0.0&FingerJoint_space=2.0&FingerJoint_width=1.0&x=61&y=57&h=57&outside=0&outside=1&thickness=5.0&burn=0.1&format=svg&labels=0&labels=1&reference=100.0&tabs=0.0&qr_code=0&inner_corners=loop&spacing=0.5&debug=0&language=fr&render=2
+Url short: https://boxes.hackerspace-bamberg.de/ClosedBox?x=61&y=57&h=57&thickness=5.0&spacing=0.5
+SettingsUrl: https://boxes.hackerspace-bamberg.de/ClosedBox?FingerJoint_style=rectangular&FingerJoint_surroundingspaces=2.0&FingerJoint_bottom_lip=0.0&FingerJoint_edge_width=1.0&FingerJoint_extra_length=0.0&FingerJoint_finger=2.0&FingerJoint_play=0.0&FingerJoint_space=2.0&FingerJoint_width=1.0&x=61&y=57&h=57&outside=0&outside=1&thickness=5.0&burn=0.1&format=svg&labels=0&labels=1&reference=100.0&tabs=0.0&qr_code=0&inner_corners=loop&spacing=0.5&debug=0&language=fr&render=2
+SettingsUrl short: https://boxes.hackerspace-bamberg.de/ClosedBox?x=61&y=57&h=57&thickness=5.0&spacing=0.5
+-->
+  <title
+     id="title1">ClosedBox</title>
+  <metadata
+     id="metadata1">
+    <rdf:RDF>
+      <cc:Work>
+        <dc:title>ClosedBox</dc:title>
+        <dc:date>2026-02-03 10:20:22</dc:date>
+        <dc:source>https://boxes.hackerspace-bamberg.de/ClosedBox?FingerJoint_style=rectangular&amp;FingerJoint_surroundingspaces=2.0&amp;FingerJoint_bottom_lip=0.0&amp;FingerJoint_edge_width=1.0&amp;FingerJoint_extra_length=0.0&amp;FingerJoint_finger=2.0&amp;FingerJoint_play=0.0&amp;FingerJoint_space=2.0&amp;FingerJoint_width=1.0&amp;x=61&amp;y=57&amp;h=57&amp;outside=0&amp;outside=1&amp;thickness=5.0&amp;burn=0.1&amp;format=svg&amp;labels=0&amp;labels=1&amp;reference=100.0&amp;tabs=0.0&amp;qr_code=0&amp;inner_corners=loop&amp;spacing=0.5&amp;debug=0&amp;language=fr&amp;render=2</dc:source>
+        <dc:source>https://boxes.hackerspace-bamberg.de/ClosedBox?x=61&amp;y=57&amp;h=57&amp;thickness=5.0&amp;spacing=0.5</dc:source>
+        <dc:description>Fully closed box
+
+This box is more of a building block than a finished item.
+Use a vector graphics program (like Inkscape) to add holes or adjust the base
+plate.
+
+See BasedBox for variant with a base.
+
+Created with Boxes.py (https://boxes.hackerspace-bamberg.de/)
+Command line: boxes ClosedBox --FingerJoint_style=rectangular --FingerJoint_surroundingspaces=2.0 --FingerJoint_bottom_lip=0.0 --FingerJoint_edge_width=1.0 --FingerJoint_extra_length=0.0 --FingerJoint_finger=2.0 --FingerJoint_play=0.0 --FingerJoint_space=2.0 --FingerJoint_width=1.0 --x=61 --y=57 --h=57 --outside=0 --outside=1 --thickness=5.0 --burn=0.1 --format=svg --labels=0 --labels=1 --reference=100.0 --tabs=0.0 --qr_code=0 --inner_corners=loop --spacing=0.5 --debug=0
+Command line short: boxes ClosedBox --x=61 --y=57 --h=57 --thickness=5.0 --spacing=0.5
+Url: https://boxes.hackerspace-bamberg.de/ClosedBox?FingerJoint_style=rectangular&amp;FingerJoint_surroundingspaces=2.0&amp;FingerJoint_bottom_lip=0.0&amp;FingerJoint_edge_width=1.0&amp;FingerJoint_extra_length=0.0&amp;FingerJoint_finger=2.0&amp;FingerJoint_play=0.0&amp;FingerJoint_space=2.0&amp;FingerJoint_width=1.0&amp;x=61&amp;y=57&amp;h=57&amp;outside=0&amp;outside=1&amp;thickness=5.0&amp;burn=0.1&amp;format=svg&amp;labels=0&amp;labels=1&amp;reference=100.0&amp;tabs=0.0&amp;qr_code=0&amp;inner_corners=loop&amp;spacing=0.5&amp;debug=0&amp;language=fr&amp;render=2
+Url short: https://boxes.hackerspace-bamberg.de/ClosedBox?x=61&amp;y=57&amp;h=57&amp;thickness=5.0&amp;spacing=0.5
+SettingsUrl: https://boxes.hackerspace-bamberg.de/ClosedBox?FingerJoint_style=rectangular&amp;FingerJoint_surroundingspaces=2.0&amp;FingerJoint_bottom_lip=0.0&amp;FingerJoint_edge_width=1.0&amp;FingerJoint_extra_length=0.0&amp;FingerJoint_finger=2.0&amp;FingerJoint_play=0.0&amp;FingerJoint_space=2.0&amp;FingerJoint_width=1.0&amp;x=61&amp;y=57&amp;h=57&amp;outside=0&amp;outside=1&amp;thickness=5.0&amp;burn=0.1&amp;format=svg&amp;labels=0&amp;labels=1&amp;reference=100.0&amp;tabs=0.0&amp;qr_code=0&amp;inner_corners=loop&amp;spacing=0.5&amp;debug=0&amp;language=fr&amp;render=2
+SettingsUrl short: https://boxes.hackerspace-bamberg.de/ClosedBox?x=61&amp;y=57&amp;h=57&amp;thickness=5.0&amp;spacing=0.5
+</dc:description>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     id="p-1"
+     style="fill:none;stroke:#ff0000;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+     transform="translate(-114.76944,-88.3)">
+    <path
+       d="m 15.1,186.6 h 10.5 c 0.055,0 0.1,-0.045 0.1,-0.1 v -4.9 c 0,-0.1 -0.1,0 0,0 h 9.8 c 0.1,0 0,-0.1 0,0 v 4.9 c 0,0.055 0.045,0.1 0.1,0.1 h 10 c 0.055,0 0.1,-0.045 0.1,-0.1 v -4.9 c 0,-0.1 -0.1,0 0,0 h 9.8 c 0.1,0 0,-0.1 0,0 v 4.9 c 0,0.055 0.045,0.1 0.1,0.1 h 10.5 5 c 0.055,0 0.1,-0.045 0.1,-0.1 v -5 -18.5 c 0,-0.055 -0.045,-0.1 -0.1,-0.1 h -4.9 c -0.1,0 0,0.1 0,0 v -9.8 c 0,-0.1 -0.1,0 0,0 h 4.9 c 0.055,0 0.1,-0.045 0.1,-0.1 v -18.5 -5 c 0,-0.055 -0.045,-0.1 -0.1,-0.1 h -5 -10.5 c -0.055,0 -0.1,0.045 -0.1,0.1 v 4.9 c 0,0.1 0.1,0 0,0 h -9.8 c -0.1,0 0,0.1 0,0 v -4.9 c 0,-0.055 -0.045,-0.1 -0.1,-0.1 h -10 c -0.055,0 -0.1,0.045 -0.1,0.1 v 4.9 c 0,0.1 0.1,0 0,0 h -9.8 c -0.1,0 0,0.1 0,0 v -4.9 c 0,-0.055 -0.045,-0.1 -0.1,-0.1 h -10.5 -5 c -0.055,0 -0.1,0.045 -0.1,0.1 v 5 18.5 c 0,0.055 0.045,0.1 0.1,0.1 H 15 c 0.1,0 0,-0.1 0,0 v 9.8 c 0,0.1 0.1,0 0,0 h -4.9 c -0.055,0 -0.1,0.045 -0.1,0.1 v 18.5 5 c 0,0.055 0.045,0.1 0.1,0.1 z"
+       stroke="rgb(0,0,0)"
+       stroke-width="0.2"
+       id="path2"
+       style="stroke:#ff0000;stroke-opacity:1" />
+  </g>
+  <g
+     id="p-2"
+     style="fill:none;stroke:#ff0000;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+     transform="translate(-121.79512,-88.3)">
+    <path
+       d="m 129.43478,148.36256 h 18.5 c 0.055,0 0.1,-0.045 0.1,-0.1 v -4.9 c 0,-0.1 -0.1,0 0,0 h 9.8 c 0.1,0 0,-0.1 0,0 v 4.9 c 0,0.055 0.045,0.1 0.1,0.1 h 18.5 c 0.055,0 0.1,-0.045 0.1,-0.1 v -5 -18.4 c 0,-0.1 -0.1,0 0,0 h 4.9 c 0.055,0 0.1,-0.045 0.1,-0.1 v -10 c 0,-0.055 -0.045,-0.1 -0.1,-0.1 h -4.9 c -0.1,0 0,0.1 0,0 v -18.399999 -5 c 0,-0.055 -0.045,-0.1 -0.1,-0.1 h -18.5 c -0.055,0 -0.1,0.045 -0.1,0.1 v 4.9 c 0,0.1 0.1,0 0,0 h -9.8 c -0.1,0 0,0.1 0,0 v -4.9 c 0,-0.055 -0.045,-0.1 -0.1,-0.1 h -18.5 c -0.055,0 -0.1,0.045 -0.1,0.1 v 5 18.399999 c 0,0.1 0.1,0 0,0 h -4.9 c -0.055,0 -0.1,0.045 -0.1,0.1 v 10 c 0,0.055 0.045,0.1 0.1,0.1 h 4.9 c 0.1,0 0,-0.1 0,0 v 18.4 5 c 0,0.055 0.045,0.1 0.1,0.1 z"
+       stroke="rgb(0,0,0)"
+       stroke-width="0.2"
+       id="path3"
+       style="stroke:#ff0000;stroke-opacity:1" />
+  </g>
+  <g
+     id="p-3"
+     style="fill:none;stroke:#ff0000;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+     transform="translate(-230.66944,-28.6)">
+    <path
+       d="m 78.8,126.9 h 18.5 c 0.055,0 0.1,-0.045 0.1,-0.1 v -4.9 c 0,-0.1 -0.1,0 0,0 h 9.8 c 0.1,0 0,-0.1 0,0 v 4.9 c 0,0.055 0.045,0.1 0.1,0.1 h 18.5 c 0.055,0 0.1,-0.045 0.1,-0.1 v -5 -18.4 c 0,-0.1 -0.1,0 0,0 h 4.9 c 0.055,0 0.1,-0.045 0.1,-0.1 v -10 c 0,-0.055 -0.045,-0.1 -0.1,-0.1 h -4.9 c -0.1,0 0,0.1 0,0 v -18.4 -5 c 0,-0.055 -0.045,-0.1 -0.1,-0.1 h -18.5 c -0.055,0 -0.1,0.045 -0.1,0.1 v 4.9 c 0,0.1 0.1,0 0,0 h -9.8 c -0.1,0 0,0.1 0,0 v -4.9 c 0,-0.055 -0.045,-0.1 -0.1,-0.1 H 78.8 c -0.055,0 -0.1,0.045 -0.1,0.1 v 5 18.4 c 0,0.1 0.1,0 0,0 h -4.9 c -0.055,0 -0.1,0.045 -0.1,0.1 v 10 c 0,0.055 0.045,0.1 0.1,0.1 h 4.9 c 0.1,0 0,-0.1 0,0 v 18.4 5 c 0,0.055 0.045,0.1 0.1,0.1 z"
+       stroke="rgb(0,0,0)"
+       stroke-width="0.2"
+       id="path4"
+       style="stroke:#ff0000;stroke-opacity:1" />
+  </g>
+  <g
+     id="p-5"
+     style="fill:none;stroke:#ff0000;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+     transform="translate(-114.76944,88.3)">
+    <path
+       d="m 15.1,62.2 h 51 c 0.055,0 0.1,-0.045 0.1,-0.1 V 43.7 c 0,-0.1 -0.1,0 0,0 h 4.9 c 0.055,0 0.1,-0.045 0.1,-0.1 v -10 c 0,-0.055 -0.045,-0.1 -0.1,-0.1 h -4.9 c -0.1,0 0,0.1 0,0 V 15.1 C 66.2,15.045 66.155,15 66.1,15 H 55.7 c -0.1,0 0,0.1 0,0 V 10.1 C 55.7,10.045 55.655,10 55.6,10 h -10 c -0.055,0 -0.1,0.045 -0.1,0.1 V 15 c 0,0.1 0.1,0 0,0 h -9.8 c -0.1,0 0,0.1 0,0 V 10.1 C 35.7,10.045 35.655,10 35.6,10 h -10 c -0.055,0 -0.1,0.045 -0.1,0.1 V 15 c 0,0.1 0.1,0 0,0 H 15.1 C 15.045,15 15,15.045 15,15.1 v 18.4 c 0,0.1 0.1,0 0,0 h -4.9 c -0.055,0 -0.1,0.045 -0.1,0.1 v 10 c 0,0.055 0.045,0.1 0.1,0.1 H 15 c 0.1,0 0,-0.1 0,0 v 18.4 c 0,0.055 0.045,0.1 0.1,0.1 z"
+       stroke="rgb(0,0,0)"
+       stroke-width="0.2"
+       id="path6"
+       style="stroke:#ff0000;stroke-opacity:1"
+       sodipodi:nodetypes="sssssssssssssssssssssssssssssssssssssssss" />
+  </g>
+  <g
+     id="p-6"
+     style="fill:none;stroke:#ff0000;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+     transform="translate(-173.21944,-26.1)">
+    <path
+       d="m 78.8,62.2 h 10.4 c 0.1,0 0,-0.1 0,0 v 4.9 c 0,0.055 0.045,0.1 0.1,0.1 h 10 c 0.055,0 0.1,-0.045 0.1,-0.1 v -4.9 c 0,-0.1 -0.1,0 0,0 h 9.8 c 0.1,0 0,-0.1 0,0 v 4.9 c 0,0.055 0.045,0.1 0.1,0.1 h 10 c 0.055,0 0.1,-0.045 0.1,-0.1 v -4.9 c 0,-0.1 -0.1,0 0,0 h 10.4 c 0.055,0 0.1,-0.045 0.1,-0.1 V 43.7 c 0,-0.1 -0.1,0 0,0 h 4.9 c 0.055,0 0.1,-0.045 0.1,-0.1 v -10 c 0,-0.055 -0.045,-0.1 -0.1,-0.1 h -4.9 c -0.1,0 0,0.1 0,0 V 15.1 c 0,-0.055 -0.045,-0.1 -0.1,-0.1 h -10.4 c -0.1,0 0,0.1 0,0 v -4.9 c 0,-0.055 -0.045,-0.1 -0.1,-0.1 h -10 c -0.055,0 -0.1,0.045 -0.1,0.1 V 15 c 0,0.1 0.1,0 0,0 h -9.8 c -0.1,0 0,0.1 0,0 V 10.1 C 99.4,10.045 99.355,10 99.3,10 h -10 c -0.055,0 -0.1,0.045 -0.1,0.1 V 15 c 0,0.1 0.1,0 0,0 H 78.8 c -0.055,0 -0.1,0.045 -0.1,0.1 v 18.4 c 0,0.1 0.1,0 0,0 h -4.9 c -0.055,0 -0.1,0.045 -0.1,0.1 v 10 c 0,0.055 0.045,0.1 0.1,0.1 h 4.9 c 0.1,0 0,-0.1 0,0 v 18.4 c 0,0.055 0.045,0.1 0.1,0.1 z"
+       stroke="rgb(0,0,0)"
+       stroke-width="0.2"
+       id="path7"
+       style="stroke:#ff0000;stroke-opacity:1" />
+  </g>
+  <rect
+     style="fill:none;stroke:#ff0000;stroke-width:0.319852"
+     id="rect1"
+     width="30"
+     height="20"
+     x="-89.169441"
+     y="113.3" />
+  <g
+     id="g5">
+    <circle
+       style="fill:none;stroke:#ff0000;stroke-width:0.184667"
+       id="path1"
+       cx="31.139662"
+       cy="117.8"
+       r="20" />
+    <circle
+       style="fill:none;stroke:#ff0000;stroke-width:0.461666"
+       id="path5"
+       cx="31.139662"
+       cy="117.8"
+       r="2.5" />
+  </g>
+</svg>
